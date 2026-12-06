@@ -1,6 +1,6 @@
 [project]
 name = "vgi-unity-catalog-worker"
-version = "0.2.0"
+version = "0.2.1"
 description = "Unity Catalog metadata (open-source Unity Catalog and Databricks) as DuckDB SQL tables: a Query.Farm VGI worker."
 readme = "README.md"
 license = "0BSD"
